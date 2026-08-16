@@ -1,0 +1,6 @@
+@SseServer_HostAddress = http://localhost:5291
+
+GET {{SseServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
