@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SseServer", "SseServer\SseServer.csproj", "{57046AC5-B024-4B45-BE8A-4986DC33BAEA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SseClient", "SseClient\SseClient.csproj", "{8524F369-E1D4-4A03-B571-321841FC02C7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{57046AC5-B024-4B45-BE8A-4986DC33BAEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{57046AC5-B024-4B45-BE8A-4986DC33BAEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{57046AC5-B024-4B45-BE8A-4986DC33BAEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8524F369-E1D4-4A03-B571-321841FC02C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8524F369-E1D4-4A03-B571-321841FC02C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8524F369-E1D4-4A03-B571-321841FC02C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8524F369-E1D4-4A03-B571-321841FC02C7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
